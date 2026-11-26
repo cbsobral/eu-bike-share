@@ -18,7 +18,11 @@ Data and code for the paper [Predicting bicycle commuting mode share for 864 Eur
 Note: `pred_class` and `pred_reg` are estimated from separate models, so they can differ. Please refer to the paper for a detailed discussion.
 
 <p align="center">
-  <img src="cycling_map.png" alt="Map of observed and predicted cycling levels in 864 European cities" width="70%">
+  <a href="https://cbsobral.github.io/eu-bike-share/">
+    <img src="cycling_map.png" alt="Map of observed and predicted cycling levels in 864 European cities" width="70%">
+  </a>
+  <br>
+  <a href="https://cbsobral.github.io/eu-bike-share/">Interactive version</a>
 </p>
 
 ## Code
