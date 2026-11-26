@@ -22,7 +22,7 @@ Note: `pred_class` and `pred_reg` are estimated from separate models, so they ca
     <img src="cycling_map.png" alt="Map of observed and predicted cycling levels in 864 European cities" width="70%">
   </a>
   <br>
-  <a href="https://carolsobral.github.io/eu-bike-share/">Interactive version</a>
+  <a href="https://cbsobral.github.io/eu-bike-share/">Interactive version</a>
 </p>
 
 ## Code
